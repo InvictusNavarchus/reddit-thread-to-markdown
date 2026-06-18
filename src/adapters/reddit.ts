@@ -1,11 +1,11 @@
-import { Logger } from "../utils/logger";
-
 export const RedditAdapter = {
 	extractPostData() {
 		const postElement = document.querySelector<HTMLElement>("shreddit-post");
 		if (!postElement) return null;
 
-		const title = postElement.getAttribute("post-title") || "";
+    const title = postElement.getAttribute("post-title") || "";
+    const dateElement = postElement.querySelector('time');
+    const date = dateElement?.getAttribute("datetime") ?? "";
 		const author = postElement.getAttribute("author") || "";
 		const subreddit = postElement.getAttribute("subreddit-name") || "";
 		const score = postElement.getAttribute("score") || "";
@@ -13,7 +13,7 @@ export const RedditAdapter = {
 		const postBody = postElement.querySelector<HTMLElement>('[id$="-post-rtjson-content"]');
 		const content = postBody ? postBody.innerText.trim() : "";
 
-		return { title, author, subreddit, score, content };
+		return { title, date, author, subreddit, score, content };
 	},
 	extractAllComments() {
 		const commentTree = document.querySelector("shreddit-comment-tree");

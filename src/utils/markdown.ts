@@ -1,6 +1,7 @@
 export const MarkdownUtils = {
-	formatPostHeader(postData: { title: string, subreddit: string, author: string, score: string }) {
-		let markdown = `# ${postData.title}\n\n`;
+	formatPostHeader(postData: { title: string, subreddit: string, date: string, author: string, score: string }) {
+    let markdown = `# ${postData.title}\n\n`;
+		markdown += `**Date:** ${postData.date}\n`;
 		markdown += `**Subreddit:** r/${postData.subreddit}\n`;
 		markdown += `**Author:** u/${postData.author}\n`;
 		markdown += `**Score:** ${postData.score}\n\n`;
