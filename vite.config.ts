@@ -7,9 +7,11 @@ export default defineConfig({
     monkey({
       entry: 'src/main.ts',
       userscript: {
+        author: "Invictus Navarchus",
+        version: "0.2.0",
         icon: 'https://vitejs.dev/logo.svg',
         namespace: 'npm/vite-plugin-monkey',
-        match: ['https://www.google.com/'],
+        match: ['https://www.reddit.com/r/*/comments/*'],
       },
     }),
   ],
