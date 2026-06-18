@@ -7,10 +7,11 @@ export const MarkdownUtils = {
 		markdown += `**Score:** ${postData.score}\n\n`;
 		return markdown;
 	},
-	formatComment(commentData: { author: string, score: string, content: string, depth: number }) {
-		const { author, score, content, depth } = commentData;
+	formatComment(commentData: { author: string, score: string, content: string, depth: number, datetime: string }) {
+		const { author, score, content, depth, datetime } = commentData;
 		const indent = "  ".repeat(depth * 2);
-		let markdown = `${indent}- **u/${author}** (*${score} points*):\n`;
+    let markdown = `${indent}- **u/${author}** (*${score} points*):\n`;
+    markdown += `${indent}  ${datetime}\n`;
 		markdown += `${indent}  > ${content.replace(/\n/g, `\n${indent}  > `)}\n\n`;
 		return markdown;
 	}

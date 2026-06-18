@@ -25,7 +25,8 @@ export const RedditAdapter = {
 		for (let i = 0; i < comments.length; i++) {
 			const el = comments[i];
 			const depth = parseInt(el.getAttribute("depth") || "0", 10);
-			const author = el.getAttribute("author");
+      const author = el.getAttribute("author");
+      const datetime = el.querySelector<HTMLElement>("time");
 			const score = el.getAttribute("score");
 			const contentElement = el.querySelector<HTMLElement>('[id$="-comment-rtjson-content"] > div');
 
@@ -34,7 +35,8 @@ export const RedditAdapter = {
 					author,
 					score: score || "0",
 					content: contentElement.innerText.trim(),
-					depth
+          depth,
+          datetime: datetime?.getAttribute("datetime") ?? ""
 				});
 			}
 		}
