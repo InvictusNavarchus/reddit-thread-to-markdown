@@ -43,6 +43,8 @@ The generated Markdown file includes:
 
 ### Example Output Structure
 
+<!-- biome-ignore format: nested replies are indented four spaces, as the tool writes them -->
+
 ```markdown
 # Thread Title
 
