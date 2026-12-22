@@ -1,7 +1,7 @@
-import { Logger } from "../utils/logger";
-import { MarkdownUtils } from "../utils/markdown";
 import { DownloadAdapter } from "../adapters/download";
 import { RedditAdapter } from "../adapters/reddit";
+import { Logger } from "../utils/logger";
+import { MarkdownUtils } from "../utils/markdown";
 
 export async function scrapeThread() {
 	Logger.log("--- SCRAPE PROCESS INITIATED ---");

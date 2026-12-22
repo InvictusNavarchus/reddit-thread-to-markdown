@@ -1,5 +1,5 @@
-import { Logger } from "../utils/logger";
 import { scrapeThread } from "../actions/scrape";
+import { Logger } from "../utils/logger";
 
 const NS = `uc_${Math.random().toString(36).slice(2, 10)}`;
 
