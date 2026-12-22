@@ -27,5 +27,7 @@ export async function scrapeThread() {
 
 	const filename = DownloadAdapter.generateFilename();
 	DownloadAdapter.downloadMarkdown(markdownContent, filename);
-	Logger.log(`--- SCRAPE PROCESS COMPLETE: Download initiated for ${filename} ---`);
+	Logger.log(
+		`--- SCRAPE PROCESS COMPLETE: Download initiated for ${filename} ---`,
+	);
 }

@@ -12,7 +12,7 @@ export const DownloadAdapter = {
 		Logger.log("Creating Blob for download...");
 		const blob = new Blob([content], { type: "text/markdown;charset=utf-8" });
 		const url = URL.createObjectURL(blob);
-		
+
 		const downloadLink = document.createElement("a");
 		downloadLink.href = url;
 		downloadLink.download = filename;
@@ -20,10 +20,10 @@ export const DownloadAdapter = {
 
 		document.body.appendChild(downloadLink);
 		downloadLink.click();
-		
+
 		setTimeout(() => {
 			document.body.removeChild(downloadLink);
 			URL.revokeObjectURL(url);
 		}, 100);
-	}
+	},
 };

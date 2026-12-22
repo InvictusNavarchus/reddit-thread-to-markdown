@@ -17,5 +17,5 @@ export const Logger = {
 	},
 	debug(...args: any[]) {
 		console.dir(...args);
-	}
+	},
 };
