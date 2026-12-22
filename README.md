@@ -74,7 +74,7 @@ Post content goes here...
 
 ## Contributing
 
-Feel free to submit issues and enhancement requests. 
+Feel free to submit issues and enhancement requests.
 
 ## License
 
